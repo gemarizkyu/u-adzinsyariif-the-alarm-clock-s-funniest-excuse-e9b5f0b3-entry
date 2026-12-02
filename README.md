@@ -10,6 +10,10 @@ Entry for [The Alarm Clock's Funniest Excuse](https://make.fun/bounty/u-adzinsya
 
 The line is 57 characters — a single line, inside the 1–100 character gate. The program writes exactly that line to `/output/entry.txt`, deterministically: no randomness, no clock, no network, no model calls, so two runs are byte-identical.
 
+## Gate
+
+The sealed scorer requires `/output/entry.txt` to be UTF-8 text of 1–100 characters, not only whitespace. This entry is 57 characters, one line, no trailing newline — verified locally by running `main.py` twice and comparing the outputs byte for byte.
+
 ## Run it
 
 ```sh
